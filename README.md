@@ -3,8 +3,8 @@
 Brochure site for OpenCurrent. Plain HTML and CSS, no build step.
 
 Pages:
-- `/` — Home
-- `/about.html` — Team
+- `/` — Home (hero, then the pitch film at `/#film`)
+- `/about.html` — History (`#story`), open-source track record, team
 - `/contact.html` — Contact (Netlify form)
 - `/thanks.html` — Post-submit (noindex)
 
@@ -21,6 +21,12 @@ Pages:
 - Originals live in `assets/img/possibilities/` (git-ignored). Optimized copies are `hero-braided*`, `banner-channels*`, and `gorge*` in both `.jpg` and `.webp`.
 - To regenerate an optimized image: `convert in.jpg -strip -resize 2200x -quality 72 out.jpg && cwebp -q 70 out.jpg -o out.webp`.
 - Team headshots are cropped square by CSS; any reasonably tight portrait works.
+
+## Film
+- The home page's `#film` section plays the pitch film from `assets/video/data-symphony.mp4` (1080p, silent, 3:30, about 30 MB), with `data-symphony-poster.jpg` as the still shown before play.
+- `assets/video/data-symphony.en.vtt` holds the captions. The same lines are the narration script, each timed to be read aloud inside its cue. If a narrated cut replaces the silent one, keep the captions and drop "Silent, with captions" from the note under the player.
+- The four chapter buttons under the player take their start and end times (seconds) from `data-start` / `data-end` in `index.html`. Update them, and the cue times, if the film is re-cut.
+- To re-encode from a master: `ffmpeg -i master.mp4 -an -c:v libx264 -preset slow -crf 27 -pix_fmt yuv420p -movflags +faststart assets/video/data-symphony.mp4`. Keep the file well under GitHub's 100 MB limit.
 
 ## Placeholders left to fill
 - Footer "Connect" column: email, LinkedIn, location (commented out in each page).

@@ -54,8 +54,56 @@
         <p class="lead">OpenCurrent turns legacy monitoring records and modern sensor networks into predictive, real-time intelligence, empowering environmental managers to anticipate change instead of reacting to it.</p>
         <div class="hero-cta">
           <a class="btn light" href="/contact.html">Work with us</a>
-          <a class="btn ghost on-dark" href="/about.html">Meet the team</a>
+          <a class="btn ghost on-dark" href="#film">Watch the film</a>
         </div>
+      </div>
+    </section>
+
+    <section class="film" id="film" aria-labelledby="film-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">The idea in three and a half minutes</p>
+          <h2 id="film-title">From a few samples a year to a living picture of the river</h2>
+          <p class="lead">This is the film we show when we introduce OpenCurrent. It follows one watershed through four ways of knowing its water, each built on the one before.</p>
+        </div>
+        <div class="film-frame">
+          <video id="film-video" controls playsinline preload="metadata" width="1920" height="1080" poster="/assets/video/data-symphony-poster.jpg" aria-describedby="film-note">
+            <source src="/assets/video/data-symphony.mp4" type="video/mp4">
+            <track kind="captions" src="/assets/video/data-symphony.en.vtt" srclang="en" label="English" default>
+            <a href="/assets/video/data-symphony.mp4">Download the film (MP4, 30 MB)</a>
+          </video>
+        </div>
+        <ol class="film-chapters" aria-label="Film chapters">
+          <li>
+            <button type="button" class="chapter" data-start="0" data-end="60">
+              <span class="chapter-time">0:00</span>
+              <span class="chapter-name">Today</span>
+              <span class="chapter-text">Lab samples, weeks or months apart. Each one a brief flash, then dark.</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="chapter" data-start="60" data-end="108">
+              <span class="chapter-time">1:00</span>
+              <span class="chapter-name">Nowcast</span>
+              <span class="chapter-text">Sensors and satellites join the samples for a continuous estimate of the water right now.</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="chapter" data-start="108" data-end="153">
+              <span class="chapter-time">1:48</span>
+              <span class="chapter-name">Forecast</span>
+              <span class="chapter-text">Weather and the river's own history carry that estimate seven days ahead.</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="chapter" data-start="153" data-end="211">
+              <span class="chapter-time">2:33</span>
+              <span class="chapter-name">Digital twin</span>
+              <span class="chapter-text">Models extend it to every reach and lake, including the ones nobody measures.</span>
+            </button>
+          </li>
+        </ol>
+        <p class="film-note" id="film-note">Silent, with captions. The film is illustrative: it shows how the pieces fit together, not results from a single project. <a href="/about.html#story">How we got here</a></p>
       </div>
     </section>
 
@@ -208,6 +256,31 @@
       window.addEventListener('scroll', function () {
         if (!ticking) { window.requestAnimationFrame(update); ticking = true; }
       }, { passive: true });
+    })();
+
+    // Film chapters: jump to a chapter, and mark the one that is playing
+    (function () {
+      var video = document.getElementById('film-video');
+      var chapters = Array.prototype.slice.call(document.querySelectorAll('.film-chapters .chapter'));
+      if (!video || !chapters.length) return;
+      function mark() {
+        var t = video.currentTime;
+        var started = t > 0 || !video.paused;
+        chapters.forEach(function (c) {
+          var on = started && t >= +c.dataset.start && t < +c.dataset.end;
+          c.classList.toggle('is-current', on);
+          if (on) c.setAttribute('aria-current', 'true'); else c.removeAttribute('aria-current');
+        });
+      }
+      chapters.forEach(function (c) {
+        c.addEventListener('click', function () {
+          video.currentTime = +c.dataset.start + 0.05;
+          var p = video.play();
+          if (p && p.catch) p.catch(function () {});
+          mark();
+        });
+      });
+      ['timeupdate', 'seeked', 'play'].forEach(function (e) { video.addEventListener(e, mark); });
     })();
   </script>
 </body>

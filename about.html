@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About | OpenCurrent</title>
-  <meta name="description" content="OpenCurrent was founded by the researchers behind MacroSheds and AquaSat to bring transparent water-quality and streamflow forecasting to the water resource sector at scale.">
+  <meta name="description" content="OpenCurrent was founded by the researchers behind MacroSheds, AquaSat, and the Poudre Water Quality Network to bring open, transparent water-quality and streamflow forecasting to the people who manage water.">
   <meta name="theme-color" content="#0d3b5c">
   <meta name="color-scheme" content="light">
   <link rel="canonical" href="https://opencurrent.us/about.html">
@@ -48,33 +48,60 @@
       <div class="container">
         <p class="eyebrow">About</p>
         <h1>Where we come from</h1>
-        <p class="lead">Before we started OpenCurrent, we were (and still are) academics and innovators focused on harmonizing disparate datasets to maximize their value to society. That work produced <a href="https://www.rossyndicate.com/projects/macrosheds">MacroSheds</a> and <a href="https://www.rossyndicate.com/projects/aquasat">AquaSat</a>. On those foundations we built models and tools to understand how headwaters function and change, and to democratize remote sensing of water quality. We started OpenCurrent to bring these innovations to the water resource sector at scale.</p>
+        <p class="lead">Before we started OpenCurrent, we were (and still are) academics trying to forecast water quantity and quality from data that was never collected to fit together. What we learned doing that, and what we built along the way, is why this company exists.</p>
       </div>
     </section>
 
-    <section class="origin" aria-labelledby="origin-title">
-      <div class="container two-col">
-        <div class="prose">
-          <p class="eyebrow">Who we are</p>
-          <h2 id="origin-title">Three founders, one shared body of work</h2>
-          <p>Matt and Mike have spent years assembling, cleaning, and publishing the environmental datasets that watershed science runs on, and turning them into models that agencies and researchers use. Adam has spent his career structuring projects in which landowners, conservation interests, and governments all come out ahead.</p>
-          <p>OpenCurrent puts those two kinds of experience together for the people who manage water: utilities, watershed groups, and agencies that need to see change coming and want to run the tools themselves.</p>
+    <section class="story" id="story" aria-labelledby="story-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">How we got here</p>
+          <h2 id="story-title">From wrangling data to watching rivers in real time</h2>
         </div>
-        <figure class="figure wide">
-          <picture>
-            <source type="image/webp" srcset="/assets/img/team-hike.webp">
-            <img src="/assets/img/team-hike.jpg" alt="The three OpenCurrent founders on a hike above treeline in the Colorado mountains" loading="lazy" width="1600" height="1200">
-          </picture>
-          <figcaption>Field meeting, Colorado high country.</figcaption>
-        </figure>
+        <ol class="timeline">
+          <li>
+            <p class="step">The starting point</p>
+            <h3>We wanted to forecast rivers. First we had to find the data.</h3>
+            <p>Matt and Mike began as academic researchers with a plain goal: better models and forecasts of how much water a river carries and what is in it. The measurements needed to do that largely existed. They were also scattered across hundreds of agencies, universities, and monitoring programs, in different formats, units, and naming schemes, with decades of field work sitting in files that few people could find, let alone combine.</p>
+            <p>On most projects, the bulk of the effort went into wrangling that data before a single model could be trained.</p>
+          </li>
+          <li>
+            <p class="step">What we built</p>
+            <h3>So we built the shared datasets, and gave them away.</h3>
+            <p><a href="https://www.rossyndicate.com/projects/aquasat">AquaSat</a> paired more than 600,000 field measurements of water quality with the satellite images taken over the same water, so that anyone could build and test remote sensing models for lakes and rivers. <a href="https://macrosheds.org">MacroSheds</a>, built with the Bernhardt Lab at Duke University and funded by the National Science Foundation, brought stream chemistry, flow, and watershed records from hundreds of long-term study sites onto one consistent, documented platform. <a href="https://data.streampulse.org">StreamPULSE</a> gave continuous stream sensor records a shared home.</p>
+            <p>All of it is open: the data, the code that assembles it, and the methods behind it. A scientist who needs twenty years of stream chemistry no longer has to start by emailing twenty people.</p>
+          </li>
+          <li>
+            <p class="step">What was still missing</p>
+            <h3>Two gaps kept showing up.</h3>
+            <p>The first was harmonization itself. Putting records from different sources into one usable form is slow, skilled work that almost nobody is funded to do, so most agencies and utilities hold archives worth far more than they can currently get out of them.</p>
+            <p>The second was time. A grab sample tells you what the river held on the day someone visited. Rivers change by the hour, after a storm, a fire, or a spill, and very few streams carry a sensor that would notice.</p>
+          </li>
+          <li>
+            <p class="step">One river</p>
+            <h3>On the Poudre, we worked on both at once.</h3>
+            <p>At Colorado State University, Matt's lab helped build the <a href="https://www.rossyndicate.com/projects/poudre-water-quality-network">Poudre Water Quality Network</a>, a set of real-time water quality stations along the Cache la Poudre River, working with the City of Fort Collins and the sensor maker In-Situ. Alongside it came the Poudre decision support system, which turns those readings into information the people managing the river's water can act on.</p>
+            <p>The Poudre showed how much the pieces help each other. Decades of samples make a new sensor more useful from its first day, and the sensors make sense of the samples.</p>
+          </li>
+          <li>
+            <p class="step">OpenCurrent</p>
+            <h3>OpenCurrent carries that beyond one river.</h3>
+            <p>We started the company in part to expand that vision: harmonize satellite imagery, grab samples, and sensor data so that water resource managers can forecast, anticipate, and mitigate threats from changing water quantity and quality.</p>
+            <p>Our specific aim is to greatly increase the number of sensors installed in streams, and the value each one brings to the people making decisions. A sensor tied into decades of samples, satellite coverage, and a forecast earns its keep in a way a lone sensor cannot.</p>
+            <p>Getting there is as much a question of arrangement as of science: who pays for a sensor, who maintains it, and who benefits from what it sees. Adam has spent his career building projects in which landowners, conservation interests, and governments all come out ahead, and he leads that side of OpenCurrent.</p>
+            <p><a class="text-link" href="/#film">Watch where this leads, in three and a half minutes</a></p>
+          </li>
+        </ol>
       </div>
     </section>
 
     <section class="products band" aria-labelledby="products-title">
       <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">Track record</p>
-          <h2 id="products-title">Data platforms built by the OpenCurrent team</h2>
+        <div class="section-head open-head">
+          <p class="eyebrow">Open by default</p>
+          <h2 id="products-title">Open data and open code are the core of our work</h2>
+          <p>The platforms below were built for anyone to use. Each one takes records that already existed, most of them collected over decades at public expense, and makes them findable and usable by people who were never in the room when they were collected. Data that has already been gathered is the least expensive data there is, and most of it is still waiting to be used.</p>
+          <p>We run OpenCurrent on the same principle. A forecast is only as useful as it is checkable, so we build on open data and open-source tools, say plainly what our methods can and cannot do, and hand our partners code they can read, run, and keep.</p>
         </div>
         <div class="grid-2">
           <div class="card product">
@@ -103,6 +130,24 @@
             <p>A new hub connecting scholars and experts interested in saltwater intrusion and sea level rise, where collaborators can find each other and share data, publications, and stories from the field.</p>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section class="origin" aria-labelledby="origin-title">
+      <div class="container two-col">
+        <div class="prose">
+          <p class="eyebrow">Who we are</p>
+          <h2 id="origin-title">Three founders, one shared body of work</h2>
+          <p>Matt and Mike have spent years assembling, cleaning, and publishing the environmental datasets that watershed science runs on, and turning them into models that agencies and researchers use. Adam has spent his career structuring projects in which landowners, conservation interests, and governments all come out ahead.</p>
+          <p>OpenCurrent puts those two kinds of experience together for the people who manage water: utilities, watershed groups, and agencies that need to see change coming and want to run the tools themselves.</p>
+        </div>
+        <figure class="figure wide">
+          <picture>
+            <source type="image/webp" srcset="/assets/img/team-hike.webp">
+            <img src="/assets/img/team-hike.jpg" alt="The three OpenCurrent founders on a hike above treeline in the Colorado mountains" loading="lazy" width="1600" height="1200">
+          </picture>
+          <figcaption>Field meeting, Colorado high country.</figcaption>
+        </figure>
       </div>
     </section>
 
