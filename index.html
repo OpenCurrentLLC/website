@@ -18,7 +18,7 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="preload" as="image" href="/assets/img/hero-braided.webp" type="image/webp" media="(min-width: 700px)">
+  <link rel="preload" as="image" href="/assets/img/station-canyon.webp" type="image/webp" media="(min-width: 701px)">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap">
@@ -40,31 +40,31 @@
 
   <main>
     <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-media" aria-hidden="true">
+      <div class="hero-media">
         <picture>
-          <source type="image/webp" media="(max-width: 700px)" srcset="/assets/img/hero-braided-sm.webp">
-          <source type="image/jpeg" media="(max-width: 700px)" srcset="/assets/img/hero-braided-sm.jpg">
-          <source type="image/webp" srcset="/assets/img/hero-braided.webp">
-          <img src="/assets/img/hero-braided.jpg" alt="" fetchpriority="high">
+          <source type="image/webp" media="(max-width: 700px)" srcset="/assets/img/station-canyon-sm.webp">
+          <source type="image/jpeg" media="(max-width: 700px)" srcset="/assets/img/station-canyon-sm.jpg">
+          <source type="image/webp" srcset="/assets/img/station-canyon.webp">
+          <img src="/assets/img/station-canyon.jpg" alt="A white pipe housing a water quality sensor, strapped to a boulder and angled down into a river in a rocky canyon" fetchpriority="high">
         </picture>
       </div>
-      <div class="container hero-inner">
+      <div class="hero-inner">
         <p class="eyebrow">Water quality &amp; streamflow forecasting</p>
         <h1 id="hero-title">Weather forecasting, built for water.</h1>
-        <p class="lead">OpenCurrent turns legacy monitoring records and modern sensor networks into predictive, real-time intelligence, empowering environmental managers to anticipate change instead of reacting to it.</p>
+        <p class="lead">We take the lab samples, satellite images and sensor records you already paid for, put them into one usable form, and build nowcasts, forecasts and digital twins of your river on top.</p>
         <div class="hero-cta">
           <a class="btn light" href="/contact.html">Work with us</a>
           <a class="btn ghost on-dark" href="#film">Watch the film</a>
         </div>
       </div>
+      <p class="hero-credit">A sensor going into the South Platte. Photo: Daniel Duncan</p>
     </section>
 
     <section class="film" id="film" aria-labelledby="film-title">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow">The idea in three and a half minutes</p>
           <h2 id="film-title">From a few samples a year to a living picture of the river</h2>
-          <p class="lead">This is the film we show when we introduce OpenCurrent. It follows one watershed through four ways of knowing its water, each built on the one before.</p>
+          <p class="lead">This is the film we show when we introduce OpenCurrent. It follows the Cache la Poudre River through four ways of knowing its water, each built on the one before.</p>
         </div>
         <div class="film-frame">
           <video id="film-video" controls playsinline preload="metadata" width="1920" height="1080" poster="/assets/video/data-symphony-poster.jpg" aria-describedby="film-note">
@@ -103,97 +103,74 @@
             </button>
           </li>
         </ol>
-        <p class="film-note" id="film-note">Silent, with captions. The film is illustrative: it shows how the pieces fit together, not results from a single project. <a href="/about.html#story">How we got here</a></p>
+        <p class="film-note" id="film-note">Silent for now, with captions. The river is the Cache la Poudre. The numbers on screen are illustrative. <a href="/about.html#story">How we got here</a></p>
       </div>
     </section>
 
-    <section class="pillars" aria-labelledby="pillars-title">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">What we do</p>
-          <h2 id="pillars-title">Predictive intelligence for changing waters</h2>
-        </div>
-        <div class="grid-3">
-          <div class="card">
-            <svg class="icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h18l6 6v22H8z"/><path d="M26 6v6h6"/><path d="M13 20h14M13 26h14M13 32h8"/></svg>
-            <h3>Harmonize the past</h3>
-            <p>Unify fragmented, multi-decade sampling archives into clean, analysis-ready datasets that give predictive models the ground truth they need.</p>
-          </div>
-          <div class="card">
-            <svg class="icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 31h30"/><path d="M7 26l7-9 6 5 7-11 6 6"/><circle cx="33" cy="17" r="2" fill="currentColor" stroke="none"/></svg>
-            <h3>Forecast in real time</h3>
-            <p>Blend satellite remote sensing, in-situ sensor networks, and physics-informed machine learning to forecast turbidity, nutrients, and flow days before a problem reaches the intake.</p>
-          </div>
-          <div class="card">
-            <svg class="icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="20" cy="14" r="6"/><path d="M8 34c0-6.6 5.4-11 12-11s12 4.4 12 11"/><path d="M30 8l3 3 5-5"/></svg>
-            <h3>Build for ownership</h3>
-            <p>Deliver open, maintainable code and a gradual handoff, with documentation, walkthroughs, and time with your staff, so your team can run its own forecasting pipelines.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="approach band" aria-labelledby="approach-title">
-      <div class="container two-col">
+    <section class="what" aria-labelledby="what-title">
+      <div class="container two-col what-cols">
         <div class="prose">
-          <p class="eyebrow">Our approach</p>
-          <h2 id="approach-title">Merging the historical record with modern technology</h2>
-          <p>Water management is shifting from periodic monitoring toward continuous data and models. Both still matter. Decades of field sampling and gauge records are the ground truth any credible model has to answer to, and modern sensors and satellites see what a monthly site visit never could.</p>
-          <p>OpenCurrent brings the two together. We bring weather-style forecasting to water quality and quantity by anchoring modern machine learning in historical ground truth, so the record you already have makes new data more useful, and new data makes the record more valuable.</p>
-          <p>We are candid about the methods we use, where they fall short, and how much confidence to place in each estimate. And we build with our partners, so the teams that rely on a forecast can understand, run, and own the code behind it.</p>
+          <h2 id="what-title">More sensors in more streams, and more from each one</h2>
+          <p>Most rivers are still watched a few samples at a time. A grab sample tells you what the river held on the day someone visited, and rivers change by the hour. We want far more streams to carry a sensor, and we want each sensor to be worth more to the person making a decision.</p>
+          <p>We start with what you already have. Decades of lab samples, the satellite record and the sensors already in the water were never collected to fit together, so the first job is putting them into one form. Then we build on it.</p>
+          <dl class="ways">
+            <div>
+              <dt>Sensor networks</dt>
+              <dd>Where sensors should go, and how few you need. The Poudre Decision Support System ran on about a dozen stations at its largest. Modeling brought that down to five.</dd>
+            </div>
+            <div>
+              <dt>Nowcasts</dt>
+              <dd>An estimate of what is in the water right now, filling the hours and weeks between lab samples.</dd>
+            </div>
+            <div>
+              <dt>Forecasts</dt>
+              <dd>The next several days, built from the nowcast, the river's history and the weather forecast, so a problem is seen before it reaches the intake.</dd>
+            </div>
+            <div>
+              <dt>Digital twins</dt>
+              <dd>A running model of the whole river network, including the reaches and lakes nobody samples.</dd>
+            </div>
+          </dl>
+          <p>You get the code as well as the forecast. We build with open-source tools, write down what we did, and spend time with your staff so your team can run it without us. We also tell you how far to trust each number and where the method falls short.</p>
           <a class="text-link" href="/about.html">Where we come from</a>
         </div>
         <figure class="figure">
           <picture>
-            <source type="image/webp" srcset="/assets/img/gorge.webp">
-            <img src="/assets/img/gorge.jpg" alt="A headwater stream cutting through a forested gorge, seen from above" loading="lazy" width="1000" height="1506">
+            <source type="image/webp" srcset="/assets/img/station-railing.webp">
+            <img src="/assets/img/station-railing.jpg" alt="A padlocked white pipe fixed to a railing above a clear mountain river" loading="lazy" width="1000" height="1334">
           </picture>
+          <figcaption>A station on the South Platte. Photo: Daniel Duncan</figcaption>
         </figure>
       </div>
     </section>
 
-    <section class="capabilities" aria-labelledby="cap-title">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">Capabilities</p>
-          <h2 id="cap-title">What this looks like in practice</h2>
-        </div>
-        <div class="grid-2">
-          <div class="card">
-            <h3>Satellite-to-stream water quality</h3>
-            <p>Calibrating remote sensing algorithms against historical grab samples to map lake and reservoir dynamics across space and time.</p>
-          </div>
-          <div class="card">
-            <h3>Predictive modeling workflows</h3>
-            <p>Training catchment-scale models that forecast acute water-quality events, such as post-fire sediment runoff or bloom conditions, from upstream precipitation and weather forecasts.</p>
-          </div>
-          <div class="card">
-            <h3>Sensor networks, made useful</h3>
-            <p>We integrate commercial in-stream sensors with lab records and weather data, turning raw readings into estimates a manager can act on.</p>
-          </div>
-          <div class="card">
-            <h3>Partnerships that hold together</h3>
-            <p>Structuring projects so that landowners, conservation interests, and governments each come out ahead, which is usually the difference between a pilot and a program that lasts.</p>
-          </div>
+    <section class="silver band" id="silver" aria-labelledby="silver-title">
+      <div class="container split-head">
+        <h2 id="silver-title">A silver network, alongside the gold standard</h2>
+        <div class="prose">
+          <p>The U.S. Geological Survey sets the gold standard for watching rivers. Its records are verified by hand before they are approved, and they are part of how federal, state and local water decisions get made. The USGS is also a neutral party, which is why its numbers so often settle a disagreement about a river. All of that takes skilled people, regular site visits and time, and much of our own work is built on what they collect.</p>
+          <p>Those extra layers of checking are not necessary everywhere, and most streams still have no sensor at all.</p>
+          <p>We are building what we call a silver network to fill that gap. We install the same sensors the USGS uses. What changes is what happens after a reading is taken: automated platforms check the data and turn it into nowcasts and forecasts, and every station draws on the rest of the network. It will not replace a record built to that standard. It brings decision value to far more places, and monitoring does not have to cost what a gold-standard gauge costs to be worth having.</p>
+          <p>We also maintain the sensors. Some of the people we talk with have told us that is what makes it possible for them, because they can't afford a full-time person on staff to do it.</p>
         </div>
       </div>
     </section>
 
-    <section class="current band" aria-labelledby="current-title">
+    <section class="current" aria-labelledby="current-title">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow">Current work</p>
           <h2 id="current-title">What we are building now</h2>
+          <p>Our existing partners include Virridy, In-Situ (now part of Ott), Denver Water and Innosphere. Two current projects:</p>
         </div>
-        <div class="grid-2">
-          <div class="card">
+        <div class="grid-2 projects">
+          <article class="project">
             <h3>Fire-to-faucet forecasting for Denver Water</h3>
-            <p>As water-system lead in the NSF ASCEND Engine's ARID program, we are assembling a public benchmark dataset that links wildfire, remote sensing, hydrology, and water-quality records across the western US, training models to forecast post-fire turbidity, organic carbon, and algal conditions, and building a prototype decision-support tool for Denver Water's supply network.</p>
-          </div>
-          <div class="card">
-            <h3>Hourly bacteria nowcasts from in-stream sensors</h3>
-            <p>For a sensor manufacturer, we run an hourly nowcast feed that combines optical sensor readings with lab-confirmed samples at dozens of recreational-water sites in North America and Europe. Every prediction is scored against the lab result once it arrives, and each site is served by whichever method has the best track record there.</p>
-          </div>
+            <p>We are the water-system lead in the NSF ASCEND Engine's ARID program. We are assembling a public benchmark dataset that links wildfire, remote sensing, hydrology and water quality records across the western US, and training models on it to forecast turbidity, organic carbon and algae after a fire. The first use is a prototype decision-support tool for Denver Water's supply network.</p>
+          </article>
+          <article class="project">
+            <h3>Hourly bacteria nowcasts with Virridy</h3>
+            <p>We run an hourly nowcast feed that combines readings from Virridy's optical sensors with lab-confirmed samples at dozens of recreational-water sites in North America and Europe. Every prediction is scored against the lab result once it arrives, and each site is served by whichever method has the best track record there.</p>
+          </article>
         </div>
       </div>
     </section>
@@ -238,7 +215,7 @@
       </div>
       <div class="footer-bottom">
         <span>© 2026 OpenCurrent LLC</span>
-        <span>Photography: Karsten Winegeart and Jessica Furtney via Unsplash</span>
+        <span>Photography: Daniel Duncan</span>
       </div>
     </div>
   </footer>

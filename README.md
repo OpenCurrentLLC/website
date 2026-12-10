@@ -17,7 +17,8 @@ Pages:
 - The site domain is assumed to be `https://opencurrent.us` in canonical/OG tags, `robots.txt`, and `sitemap.xml`. Search and replace if that changes.
 
 ## Images
-- Hero and banner photos are Unsplash (Karsten Winegeart, Jessica Furtney), credited in the footer.
+- Hero, banner and station photos are our own, taken by Daniel Duncan and credited in the footer and captions: `station-*` and `banner-weir` in `.jpg` and `.webp`. Location metadata was stripped when they were resized.
+- The earlier Unsplash photos (`hero-braided*`, `banner-channels*`, `gorge*`) are no longer used on any page.
 - Originals live in `assets/img/possibilities/` (git-ignored). Optimized copies are `hero-braided*`, `banner-channels*`, and `gorge*` in both `.jpg` and `.webp`.
 - To regenerate an optimized image: `convert in.jpg -strip -resize 2200x -quality 72 out.jpg && cwebp -q 70 out.jpg -o out.webp`.
 - Team headshots are cropped square by CSS; any reasonably tight portrait works.
