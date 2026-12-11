@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <circle cx="16" cy="16" r="12.5" stroke="#0d3b5c" stroke-width="2.6"/>
-  <path d="M6.5 18.2c3.2-3.4 6.3-3.4 9.5 0s6.3 3.4 9.5 0" stroke="#d4802a" stroke-width="2.6"/>
-  <path d="M9 13c2.3-2.4 4.7-2.4 7 0s4.7 2.4 7 0" stroke="#0d3b5c" stroke-width="2" opacity=".55"/>
+<!-- OpenCurrent mark, primary form: for navy (#0d3b5c) and other dark grounds. On white, use logo-on-light.svg. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4 4 56 56" fill="none">
+  <circle cx="32" cy="32" r="24" stroke="#d4802a" stroke-width="4"/>
+  <path d="M13.43 28c6.19-6 12.38-6 18.57 0s12.38 6 18.57 0A19 19 0 1 1 13.43 28Z" fill="#4a90b8"/>
+  <path d="M13.97 38c6.01 6 12.02 6 18.03 0s12.02-6 18.03 0A19 19 0 0 1 13.97 38Z" fill="#ffffff"/>
 </svg>

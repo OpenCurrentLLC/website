@@ -12,7 +12,7 @@ Pages:
 - Each page carries its own header and footer markup; keep them in sync when changing nav or footer links.
 - Styles live in `assets/css/styles.css`. Palette and type are set as CSS variables at the top.
 - Fonts (Source Serif 4, Source Sans 3) load from Google Fonts; the CSS falls back to Georgia and system sans if they fail.
-- Logo mark: `assets/img/logo.svg` (header, footer) and `assets/img/favicon.svg`. Share image: `assets/img/og-image.jpg` (1200×630).
+- Logo: the "two depths" mark (orange ring, light blue layer over a second wave). Primary form is `assets/img/logo.svg`, white lower wave, for navy grounds (`#0d3b5c`): the header and footer. `assets/img/logo-on-light.svg` has a navy lower wave and is only for places that must be white or light. `assets/img/favicon.svg` is the primary form on a navy tile. Colors: ring `#d4802a`, upper layer `#4a90b8`. Share image: `assets/img/og-image.jpg` (1200×630).
 - Contact form spam protection: Netlify's built-in reCAPTCHA (the empty `data-netlify-recaptcha` div, filled in at deploy) plus a spam-trap field (`referral`, positioned off-screen by `.field-ref`). Submissions with `referral` filled in are discarded, so keep it out of sight and keep its name in sync with `netlify-honeypot` on the form.
 - The site domain is assumed to be `https://opencurrent.us` in canonical/OG tags, `robots.txt`, and `sitemap.xml`. Search and replace if that changes.
 
